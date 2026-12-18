@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "**/.htaccess": "apacheconf"
+  },
+  "google.datacloud.agent.skills.autoUpdate": false,
+  "telemetry.telemetryLevel": "off"
+}
