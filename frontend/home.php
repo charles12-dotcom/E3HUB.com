@@ -187,15 +187,15 @@ if (isset($_COOKIE['user_id'])) {
         </div>
         <div class="box-container">
             <div class="box">
-                <img src="../image/Phones and tablets/Original Xiaomi 17 Pro Max 512GB 16GB .jfif" alt="Phones and tablets">
+                <img src="../image/Phones and tablets/xiaomi-17-pro-max.jfif" alt="Phones and tablets">
                 <a href="menu.php" class="btn">Phones</a>
             </div>
             <div class="box">
-                <img src="../image/laptops/Early Dell XPS 15 9500 product page confirms….jfif" alt="Laptops">
+                <img src="../image/laptops/dell-xps-15-9500.jfif" alt="Laptops">
                 <a href="menu.php" class="btn">Laptops</a>
             </div>
             <div class="box">
-                <img src="../image/acessoriez/24,000mAh 3-Port Portable Charger with 140W….jfif" alt="Accessories">
+                <img src="../image/acessoriez/powerbank-24000mah.jfif" alt="Accessories">
                 <a href="menu.php" class="btn">Accessories</a>
             </div>
             <div class="box">
@@ -207,7 +207,7 @@ if (isset($_COOKIE['user_id'])) {
                 <a href="menu.php" class="btn">Consoles</a>
             </div>
             <div class="box">
-                <img src="../image/smartwatches/Samsung Galaxy Watch 7 44mm Bluetooth AI….jfif" alt="Smartwatches">
+                <img src="../image/smartwatches/galaxy-watch7-44mm.jfif" alt="Smartwatches">
                 <a href="menu.php" class="btn">Watches</a>
             </div>
         </div>
@@ -230,7 +230,7 @@ if (isset($_COOKIE['user_id'])) {
             </div>
             <div class="box">
                 <div class="overlay"></div>
-                <img src="../image/smartwatches/Das Xiaomi Smart Band 9 Pro ist ein vielseitiger….jfif" alt="Smartwatch">
+                <img src="../image/smartwatches/xiaomi-band9-pro.jfif" alt="Smartwatch">
                 <div class="detail fadein-bottom">
                     <h1>SMARTWATCHES</h1>
                     <div class="flex-btn"><a href="menu.php" class="btn">Shop Now</a></div>
@@ -274,7 +274,7 @@ if (isset($_COOKIE['user_id'])) {
         <div class="box-container">
             <div class="box">
                 <div class="box-overlay"></div>
-                <img src="../image/laptops/Apple MacBook Air 13 inch laptop, now with the….jfif" alt="Apple MacBook Air 13-inch">
+                <img src="../image/laptops/macbook-air-13.jfif" alt="Apple MacBook Air 13-inch">
                 <div class="box-details fadein-bottom">
                     <h1>$999.99</h1>
                     <p>Apple MacBook Air 13-inch</p>
@@ -310,7 +310,7 @@ if (isset($_COOKIE['user_id'])) {
             </div>
             <div class="box">
                 <div class="box-overlay"></div>
-                <img src="../image/smartwatches/Bag great deals on incredible Apple Watch Series….jfif" alt="Apple Watch Series">
+                <img src="../image/smartwatches/apple-watch-deals.jfif" alt="Apple Watch Series">
                 <div class="box-details fadein-bottom">
                     <h1>$399.99</h1>
                     <p>Apple Watch Series</p>
@@ -319,7 +319,7 @@ if (isset($_COOKIE['user_id'])) {
             </div>
             <div class="box">
                 <div class="box-overlay"></div>
-                <img src="../image/audio/Sony WH-1000XM5 Premium Noise Canceling….jfif" alt="Sony WH-1000XM5 headphones">
+                <img src="../image/audio/sony-wh1000xm5.jfif" alt="Sony WH-1000XM5 headphones">
                 <div class="box-details fadein-bottom">
                     <h1>$349.99</h1>
                     <p>Sony WH-1000XM5 Noise Canceling</p>

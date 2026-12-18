@@ -399,3 +399,7 @@ FodyWeavers.xsd
 
 # JetBrains Rider
 *.sln.iml
+
+# E3HUB local secrets
+components/connect.php
+components/payment_config.php

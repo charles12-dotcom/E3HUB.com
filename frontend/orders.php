@@ -1,5 +1,11 @@
 <?php
+if (session_status() === PHP_SESSION_NONE) {
+    session_start();
+}
 require_once '../components/connect.php';
+
+$payment_success = $_SESSION['payment_success'] ?? '';
+unset($_SESSION['payment_success']);
 
 if (!isset($_COOKIE['user_id'])) {
     header('Location: login.php');
@@ -41,6 +47,11 @@ $order_items = $select_orders->fetchAll(PDO::FETCH_ASSOC);
     </div>
 
     <div class="products">
+        <?php if ($payment_success !== '') : ?>
+            <div class="site-message site-message--success" style="max-width: 1100px; margin: 1.5rem auto 0;">
+                <?= e($payment_success); ?>
+            </div>
+        <?php endif; ?>
         <div class="heading">
             <h1>Order History</h1>
             <img src="../image/divider-swirls.png" alt="divider">
